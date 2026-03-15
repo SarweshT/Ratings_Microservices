@@ -1,0 +1,14 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.idea/
+*.iml
+*.class
+*.log
+.DS_Store
+*.swp
+*.swo
+*.log
+*.yml
+*.xml
